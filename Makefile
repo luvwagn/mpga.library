@@ -23,9 +23,10 @@
 # LIBNAME=mpega.library builds the same library under mpega.library's own
 # name, as a drop-in for programs that open that.
 #
-# Needs AmigaPorts' m68k-amigaos-gcc 16.2 (rc24 or later; the continuation
-# of bebbo's amiga-gcc), with libnix (-noixemul), a C compiler for this
-# computer, and for the tests amitools' vamos.
+# Needs AmigaPorts' m68k-amigaos-gcc 16.2 (rc24 or later, built and tested
+# with rc28; the continuation of bebbo's amiga-gcc), with libnix
+# (-noixemul), a C compiler for this computer, and for the tests amitools'
+# vamos.
 
 CC      = m68k-amigaos-gcc
 STRIP   = m68k-amigaos-strip
